@@ -4,7 +4,7 @@ A mobile-first storefront for beauty products and fashion accessories, with a Wh
 
 ## Features implemented
 - Product catalogue with categories, search, offers filter, and product detail modal with multi-image gallery
-- Persistent shopping bag (`localStorage`) with stock-aware quantities, promotion pricing, and WhatsApp order handoff
+- Persistent shopping cart (`localStorage`) with stock-aware quantities, promotion pricing, and WhatsApp order handoff
 - Admin authentication (`/admin`) verified against `public.admin_users`
 - Full admin CRUD for products, categories, promotions, delivery settings, and store settings
 - Supabase Storage upload support (`product-images` bucket) and external image URL support
