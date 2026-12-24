@@ -1,0 +1,10 @@
+{
+  "name": "ABC STORES",
+  "short_name": "ABC STORES",
+  "description": "Beauty, style and accessories",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f7",
+  "theme_color": "#302723",
+  "icons": []
+}
