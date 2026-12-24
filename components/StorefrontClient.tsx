@@ -429,7 +429,7 @@ export default function StorefrontClient({ data }: { data: StorefrontData }) {
               <div style={{ position: "relative" }}>
                 <Search
                   size={16}
-                  style={{ position: "absolute", left: 13, top: 14, color: "#958a81" }}
+                  style={{ position: "absolute", left: 13, top: 14, color: "#a84b6b" }}
                 />
                 <input
                   className="search"
@@ -574,8 +574,9 @@ export default function StorefrontClient({ data }: { data: StorefrontData }) {
             bottom: 20,
             left: "50%",
             transform: "translateX(-50%)",
-            background: "#302723",
-            color: "#fff",
+            background: "#111111",
+            color: "#fbd8e6",
+            border: "1px solid #f2b8cf",
             padding: "13px 20px",
             zIndex: 75,
             fontSize: 12
@@ -649,7 +650,7 @@ export default function StorefrontClient({ data }: { data: StorefrontData }) {
                   </div>
                   <p className="muted">{selectedProduct.description}</p>
                   {selectedPricing.promotion?.description && (
-                    <p className="muted" style={{ fontSize: 12, color: "#98776b" }}>
+                    <p className="muted" style={{ fontSize: 12, color: "#a84b6b" }}>
                       Offer: {selectedPricing.promotion.description}
                     </p>
                   )}
@@ -773,7 +774,7 @@ export default function StorefrontClient({ data }: { data: StorefrontData }) {
               )}
             </div>
 
-            <div style={{ borderTop: "1px solid #eee", paddingTop: 17 }}>
+            <div style={{ borderTop: "1px solid #f4dde6", paddingTop: 17 }}>
               <div
                 style={{
                   display: "flex",

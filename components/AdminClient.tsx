@@ -511,7 +511,7 @@ export default function AdminClient() {
             flexWrap: "wrap"
           }}
         >
-          <Link href="/" className="brand" style={{ textDecoration: "none", color: "#211e1b" }}>
+          <Link href="/" className="brand" style={{ textDecoration: "none", color: "#111111" }}>
             {settings.store_name}
           </Link>
           <Link href="/" className="muted" style={{ textDecoration: "none" }}>
@@ -529,7 +529,7 @@ export default function AdminClient() {
               style={{
                 width: 48,
                 height: 48,
-                background: "#eee7df",
+                background: "#fdeef4",
                 display: "grid",
                 placeItems: "center",
                 marginBottom: 22
@@ -606,11 +606,11 @@ export default function AdminClient() {
             </p>
             <pre
               style={{
-                background: "#f5f2ee",
+                background: "#fff7fa",
                 padding: 12,
                 fontSize: 11,
                 overflowX: "auto",
-                border: "1px solid #e3dcd5"
+                border: "1px solid #f2d4df"
               }}
             >{`insert into public.admin_users (user_id) values ('${userId}');`}</pre>
             <button className="secondary-btn" onClick={handleSignOut} style={{ marginTop: 14 }}>
@@ -639,8 +639,8 @@ export default function AdminClient() {
                   style={{
                     justifyContent: "flex-start",
                     gap: 8,
-                    background: section === s.label ? "#302723" : "transparent",
-                    color: section === s.label ? "white" : "#302723"
+                    background: section === s.label ? "#111111" : "transparent",
+                    color: section === s.label ? "#fbd8e6" : "#111111"
                   }}
                 >
                   <s.icon size={14} />
@@ -748,7 +748,7 @@ export default function AdminClient() {
                 <div style={{ marginTop: 22, display: "grid", gap: 28 }}>
                   <form
                     onSubmit={handleSaveProduct}
-                    style={{ background: "#faf9f7", padding: 20, border: "1px solid #ece5de" }}
+                    style={{ background: "#fff7fa", padding: 20, border: "1px solid #f2d4df" }}
                   >
                     <h3 style={{ fontFamily: "Georgia,serif", fontWeight: 400, marginTop: 0 }}>
                       {productForm.id ? "Edit product" : "Add new product"}
@@ -928,8 +928,8 @@ export default function AdminClient() {
                                   height: 20,
                                   borderRadius: "50%",
                                   border: 0,
-                                  background: "#302723",
-                                  color: "#fff",
+                                  background: "#111111",
+                                  color: "#fbd8e6",
                                   cursor: "pointer",
                                   fontSize: 11
                                 }}
@@ -1072,7 +1072,7 @@ export default function AdminClient() {
                 <div style={{ marginTop: 22, display: "grid", gap: 24 }}>
                   <form
                     onSubmit={handleSaveCategory}
-                    style={{ background: "#faf9f7", padding: 20, border: "1px solid #ece5de" }}
+                    style={{ background: "#fff7fa", padding: 20, border: "1px solid #f2d4df" }}
                   >
                     <h3 style={{ fontFamily: "Georgia,serif", fontWeight: 400, marginTop: 0 }}>
                       {categoryForm.id ? "Edit category" : "Add category"}
@@ -1212,7 +1212,7 @@ export default function AdminClient() {
                 <div style={{ marginTop: 22, display: "grid", gap: 24 }}>
                   <form
                     onSubmit={handleSavePromotion}
-                    style={{ background: "#faf9f7", padding: 20, border: "1px solid #ece5de" }}
+                    style={{ background: "#fff7fa", padding: 20, border: "1px solid #f2d4df" }}
                   >
                     <h3 style={{ fontFamily: "Georgia,serif", fontWeight: 400, marginTop: 0 }}>
                       {promoForm.id ? "Edit promotion" : "Create promotion"}
